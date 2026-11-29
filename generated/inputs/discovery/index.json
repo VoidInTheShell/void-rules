@@ -18,15 +18,8 @@
       "metadata": {
         "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/meta"
       },
-      "sha256": "2bbd555f7dd13e6ea720dd2fbae4c56669fb8773ad1b26cad23b7808adc1ce1a",
+      "sha256": "d8fe8de8b248e4fb43a39fe69f3845ec64bd586816babf793152987327bd09d4",
       "size": 816
-    },
-    "meta-companion-views-4c23385350cad372": {
-      "metadata": {
-        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/38edbf95fff300bc9e3529da1872003a67851a54"
-      },
-      "sha256": "d35d8d18fa0f06076f371e9895768c41dc5a3efdf759712c97c0638fa647a5e6",
-      "size": 610
     },
     "meta-companion-views-8405acd39350d768": {
       "metadata": {
@@ -35,12 +28,19 @@
       "sha256": "59e8527543166f9722617a859b077d25ee6e937055c2d45d49bf3337c6286576",
       "size": 296150
     },
-    "meta-companion-views-eb87468cbfc396f1": {
+    "meta-companion-views-88bf63d2303fe937": {
       "metadata": {
-        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/cdfef458a1b44527968170c56e987bf24525f44b?recursive=1"
+        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/211c9f287a4dc484373539b46478dedbf22309a2"
       },
-      "sha256": "ba5e982cbdaf3fce2e47acd1ff49ba76cfc6fdb3fa9cff3aabe581c06f61d8af",
-      "size": 2361394
+      "sha256": "9b860e3ad9bc375e5f149ff07d40420a113f3292cfca4982690a489dd21a89b5",
+      "size": 610
+    },
+    "meta-companion-views-f7959cb7a0ba259f": {
+      "metadata": {
+        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/9fd707bcf1562b55316767e5301336a31273b38d?recursive=1"
+      },
+      "sha256": "db4bce57781cd878fbee2513b18a4f639c9f7a1e2ea5ea729151ef77184941eb",
+      "size": 2361393
     }
   },
   "version": 1

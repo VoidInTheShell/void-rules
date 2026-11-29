@@ -1,8 +1,8 @@
 {
   "candidate_store": {
     "path": "generated/discovery/candidates.json.gz",
-    "sha256": "b1684c14562c2826779b3762342e138bf9c5908eb30be5c84eb28174eed9bb55",
-    "size": 260381,
+    "sha256": "5dd7e82073725cd13ae690da415530f4c5ee0842af207f55b862bd0ad43d5d8a",
+    "size": 260382,
     "total": 5202
   },
   "counts": {
@@ -23,7 +23,7 @@
       "discoverer": "meta-companion-views",
       "endpoints": 4,
       "matched_files": 11430,
-      "response_set_sha256": "c615cf364b983151c9e50e9c20f8da99760882381d23fd480295d47fc00a95da"
+      "response_set_sha256": "4b4cfbc5efa6341e1391342a7bb4f2e21e75b4fe7e6f7b54e12113ffd7e2424f"
     }
   ],
   "stale_rejections": [],

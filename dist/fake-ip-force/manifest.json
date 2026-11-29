@@ -24,8 +24,8 @@
     "jsonl": {
       "path": "rules.jsonl.gz",
       "represented_rules": 28188,
-      "sha256": "4107e27dbf04346481ad21b33bd6e6672253b06e9a64e7ea0aef3ba0542b2e76",
-      "size": 460018,
+      "sha256": "4ab0b076ff2488f64ca61baf0c53c9c3af307b28d33f24aab85d9e2e078bb6da",
+      "size": 460076,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
