@@ -6,16 +6,16 @@
   },
   "counts": {
     "by_action": {
-      "block": 254786
+      "block": 255136
     },
     "by_kind": {
       "domain": 1124,
       "domain_keyword": 5,
-      "domain_suffix": 253644,
+      "domain_suffix": 253994,
       "ip_cidr": 13
     },
     "protected": 4,
-    "total": 254786
+    "total": 255136
   },
   "description": "Advertising and tracking rules with block and allow polarity preserved.",
   "outputs": {
@@ -28,52 +28,52 @@
     },
     "adguard-block": {
       "path": "adguard-block.txt",
-      "represented_rules": 254773,
-      "sha256": "48a0d62e57564f95788fb977a8748f16a8b6b220ecb05542f728cbb05655c8b1",
-      "size": 6051580,
+      "represented_rules": 255123,
+      "sha256": "12049c8870a6f59571ec6e718c4099d80c2cd6604ab90ec7fa209cdc59289a02",
+      "size": 6059446,
       "skipped_rules": 13
     },
     "jsonl": {
       "path": "rules.jsonl.gz",
-      "represented_rules": 254786,
-      "sha256": "5ad50403fb2966f0ed80977d4ffdb06eb842d10ace34883a804290599da10559",
-      "size": 4979529,
+      "represented_rules": 255136,
+      "sha256": "8157f5f3ddc6e5e46c86d59aeaa65d5df451108f52cc8242c47e80ee233c267c",
+      "size": 4982887,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
       "path": "mihomo-classical.list",
-      "represented_rules": 254786,
-      "sha256": "fa79a3ac821fbe5906c3360fbf5952d333c63b59f7f046dfa187c7a0fb7b9385",
-      "size": 8847784,
+      "represented_rules": 255136,
+      "sha256": "a0278f3c8f980e7580b9f2a416716f760c2c82066e9134b90801364d8acf10a9",
+      "size": 8859500,
       "skipped_rules": 0
     },
     "mihomo-classical-yaml": {
       "path": "mihomo-classical.yaml",
-      "represented_rules": 254786,
-      "sha256": "7fb4cc50c916cdaddecc19011f324de5f7aecc096c997272847d9d421f06ccf3",
-      "size": 9357365,
+      "represented_rules": 255136,
+      "sha256": "6e80eb3356205a66f424f695762f598058f40cb83aed752496c7d9eaa0240387",
+      "size": 9369781,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
       "compacted_rules": 290,
       "path": "mihomo-domain.mrs",
-      "represented_rules": 254768,
-      "sha256": "f1d9f3ba26cf56adc06ac4b8ba1f38766f4bc2668f5b6c0a607389d8f09b4cd5",
-      "size": 2458033,
+      "represented_rules": 255118,
+      "sha256": "7f971779207971bc3ec1fd76ec3275ba11ff4f26151339d4f39dc97482d21b46",
+      "size": 2409726,
       "skipped_rules": 18
     },
     "mihomo-domain-text": {
       "path": "mihomo-domain.list",
-      "represented_rules": 254768,
-      "sha256": "88cb6c5be57ef3761a1dffa0edea2dce2349cd67e23d7e9c82483844ca8bcd86",
-      "size": 5795548,
+      "represented_rules": 255118,
+      "sha256": "462081c4f203b340d36e15f5b30f7b48714be8a99ed6596ad25eda33788c21bd",
+      "size": 5803064,
       "skipped_rules": 18
     },
     "mihomo-domain-yaml": {
       "path": "mihomo-domain.yaml",
-      "represented_rules": 254768,
-      "sha256": "e15d874855388a2aefa9e1bcf73eeac6fc629a3ebdd034ede8073becd8a03758",
-      "size": 6305093,
+      "represented_rules": 255118,
+      "sha256": "0ec8d41c50d3483fe687e5c18a01ce95710e69685dcc6a9031e2142bdc419737",
+      "size": 6313309,
       "skipped_rules": 18
     },
     "mihomo-ipcidr-mrs": {
@@ -82,27 +82,27 @@
       "represented_rules": 13,
       "sha256": "acfd8547473cec48adf04c5bcb539d9f3078cb82d3666077768ef7ffff78d412",
       "size": 113,
-      "skipped_rules": 254773
+      "skipped_rules": 255123
     },
     "mihomo-ipcidr-text": {
       "path": "mihomo-ipcidr.list",
       "represented_rules": 13,
       "sha256": "a234e36e61707e9f74dedae03928b0d1ae03aa29ee84768daf85b0a153faa535",
       "size": 229,
-      "skipped_rules": 254773
+      "skipped_rules": 255123
     },
     "mihomo-ipcidr-yaml": {
       "path": "mihomo-ipcidr.yaml",
       "represented_rules": 13,
       "sha256": "f1e0afb682b2ed6222d9ed78301fa936ddc8a62cf975aedd5e3a34c4ecf1c26d",
       "size": 264,
-      "skipped_rules": 254773
+      "skipped_rules": 255123
     },
     "plain-domain": {
       "path": "plain-domain.txt",
-      "represented_rules": 254768,
-      "sha256": "88cb6c5be57ef3761a1dffa0edea2dce2349cd67e23d7e9c82483844ca8bcd86",
-      "size": 5795548,
+      "represented_rules": 255118,
+      "sha256": "462081c4f203b340d36e15f5b30f7b48714be8a99ed6596ad25eda33788c21bd",
+      "size": 5803064,
       "skipped_rules": 18
     },
     "plain-ip": {
@@ -110,13 +110,13 @@
       "represented_rules": 13,
       "sha256": "a234e36e61707e9f74dedae03928b0d1ae03aa29ee84768daf85b0a153faa535",
       "size": 229,
-      "skipped_rules": 254773
+      "skipped_rules": 255123
     },
     "xray-domain-list": {
       "path": "xray-domain-list.txt",
-      "represented_rules": 254773,
-      "sha256": "e176a00f02f856e1ca31b50b8a666f47b7f029850d2037a1cbddef43ff634217",
-      "size": 7069517,
+      "represented_rules": 255123,
+      "sha256": "339de7c5bef18c9a0d993651343603d9e5ca4ae5e32bf7333dd75578c27d5757",
+      "size": 7078783,
       "skipped_rules": 13
     },
     "xray-geoip-dat": {
@@ -128,9 +128,9 @@
     },
     "xray-geosite-dat": {
       "path": "xray-geosite.dat",
-      "represented_rules": 254773,
-      "sha256": "3accd36e0881d0d6f9b847b52ea88f79ef47cf79822e9e2bdab8c4dbddf2f01b",
-      "size": 6562214,
+      "represented_rules": 255123,
+      "sha256": "114b1ae257bd3a4821681077e5efc3e1a149a379f96e7d9390074d1469652a97",
+      "size": 6570780,
       "skipped_rules": 0
     }
   },
@@ -138,7 +138,7 @@
   "rulesets": [],
   "source_contributions": {
     "awavenue-ads": 998,
-    "loyalsoldier-reject": 205156,
+    "loyalsoldier-reject": 205505,
     "metacubex-ads": 909,
     "overlay:ads": 4,
     "snapei-reject": 173568
