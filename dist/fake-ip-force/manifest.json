@@ -6,83 +6,83 @@
   },
   "counts": {
     "by_action": {
-      "fake_ip_force": 28189
+      "fake_ip_force": 28190
     },
     "by_kind": {
       "domain": 738,
       "domain_keyword": 19,
-      "domain_suffix": 27384,
+      "domain_suffix": 27385,
       "ip_cidr": 32,
       "opaque_classical": 2,
       "process_name": 14
     },
     "protected": 71,
-    "total": 28189
+    "total": 28190
   },
   "description": "Proxy-oriented names that receive Fake-IP after real-IP compatibility exceptions.",
   "outputs": {
     "jsonl": {
       "path": "rules.jsonl.gz",
-      "represented_rules": 28189,
-      "sha256": "14119e6cbfbfd7b00362ea41ae65d791e46b95a133df24a4018db294eeeac71a",
-      "size": 460160,
+      "represented_rules": 28190,
+      "sha256": "72e386592bf8b62d77b1e853745e2c2d774c8ab5400454b8217ec754e106fef4",
+      "size": 460122,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
       "path": "mihomo-classical.list",
-      "represented_rules": 28189,
-      "sha256": "8aefa93b3ef36320b4277095f252d4706f7b9894dcde38f4cf1309409c22db74",
-      "size": 807990,
+      "represented_rules": 28190,
+      "sha256": "3ebad768c98f1c51fe8356ccabdb4f9ae1bb75d8f8b2feebe2e641996bb645ec",
+      "size": 808024,
       "skipped_rules": 0
     },
     "mihomo-classical-yaml": {
       "path": "mihomo-classical.yaml",
-      "represented_rules": 28189,
-      "sha256": "a17c823e991246279e01c75738ade56970793bb792015878e2a50c66d4678e80",
-      "size": 864377,
+      "represented_rules": 28190,
+      "sha256": "3bdd9ba024e0f6350c438f74e94e3ba9c129e872bd54bb0570fa5395dc1506a4",
+      "size": 864413,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
       "compacted_rules": 16,
       "path": "mihomo-domain.mrs",
-      "represented_rules": 28122,
-      "sha256": "d0d7a5453799dda2d477e27c83ea9e1ea086def53631bba0632ab387b964ff10",
+      "represented_rules": 28123,
+      "sha256": "129fca764eb603087021fdb37029d06be24d82e1551c89aafef3d1da24ee4e81",
       "size": 204282,
       "skipped_rules": 67
     },
     "mihomo-domain-text": {
       "path": "mihomo-domain.list",
-      "represented_rules": 28122,
-      "sha256": "57750b88ed1724c5f87291e4536702c013d0b97c6c5ed01f544c85f5b9a41b8c",
-      "size": 472489,
+      "represented_rules": 28123,
+      "sha256": "9de0b30b598554a4b4a87347a09d58f5c70a39876e6644ccb44fce143063a364",
+      "size": 472511,
       "skipped_rules": 67
     },
     "mihomo-domain-yaml": {
       "path": "mihomo-domain.yaml",
-      "represented_rules": 28122,
-      "sha256": "94d19a8403549364ca16b9e64cdf8f834a0eea0e21a31cbb29d5cfaea225eecd",
-      "size": 528742,
+      "represented_rules": 28123,
+      "sha256": "2645e5fee9ca30631b73ba06fde9848787fafba54486cf881d414eb79ba1f82d",
+      "size": 528766,
       "skipped_rules": 67
     },
     "plain-domain": {
       "path": "plain-domain.txt",
-      "represented_rules": 28122,
-      "sha256": "57750b88ed1724c5f87291e4536702c013d0b97c6c5ed01f544c85f5b9a41b8c",
-      "size": 472489,
+      "represented_rules": 28123,
+      "sha256": "9de0b30b598554a4b4a87347a09d58f5c70a39876e6644ccb44fce143063a364",
+      "size": 472511,
       "skipped_rules": 67
     },
     "xray-domain-list": {
       "path": "xray-domain-list.txt",
-      "represented_rules": 28141,
-      "sha256": "a38e667b7ca3a8f87c08d90062ea2561493553ced9d419829c5b772c9971f911",
-      "size": 613423,
+      "represented_rules": 28142,
+      "sha256": "4efba0be9ea0f6e997685a07aae9a68245a415906d2ed0b1b03ac92857dad1e6",
+      "size": 613450,
       "skipped_rules": 48
     },
     "xray-geosite-dat": {
       "path": "xray-geosite.dat",
-      "represented_rules": 28141,
-      "sha256": "27e0b9dab7af57a0e385ac1d8406f8b69e00931b0a5e2a9be95faabfcfc15b70",
-      "size": 558579,
+      "represented_rules": 28142,
+      "sha256": "714a5e48d1d05feba750acedb3849bf2c485763aa39bb66ba72bb7831edbd1a2",
+      "size": 558604,
       "skipped_rules": 0
     }
   },
@@ -109,7 +109,7 @@
     "metacubex-anthropic": 21,
     "metacubex-cryptocurrency": 241,
     "metacubex-finance": 663,
-    "metacubex-geolocation-not-cn": 27132,
+    "metacubex-geolocation-not-cn": 27133,
     "overlay:ai": 9,
     "overlay:cross-border-finance": 34,
     "overlay:fake-ip-force": 16,

@@ -1396,6 +1396,7 @@ domain:alibabacloud.com.hk
 domain:alibabacloud.com.my
 domain:alibabacloud.com.sg
 domain:alibabacloud.com.tw
+domain:alibabacloudsso.com
 domain:alicloud.com
 domain:alienware.ae
 domain:alienware.at
