@@ -2,9 +2,11 @@ payload:
 - +.ads-twitter.com
 - +.agentclientprotocol.com
 - +.ai.com
+- +.ai.meta.com
 - +.ai.studio
 - +.aicode.googleapis.com
 - +.aida.googleapis.com
+- +.aidemos.meta.com
 - +.aisandbox-pa.googleapis.com
 - +.aistudio.google.com
 - +.algolia.net
@@ -128,6 +130,7 @@ payload:
 - +.langchain.com
 - +.launchdarkly.com
 - +.liveperson.net
+- +.llama.com
 - +.lmstudio.ai
 - +.lovart.ai
 - +.lpsnmedia.net
@@ -215,6 +218,7 @@ payload:
 - +.twttr.net
 - +.twvid.com
 - +.typesafe.ai
+- +.vibes.ai
 - +.vine.co
 - +.windsurf.build
 - +.windsurf.com

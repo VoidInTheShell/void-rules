@@ -1,9 +1,11 @@
 domain:ads-twitter.com
 domain:agentclientprotocol.com
 domain:ai.com
+domain:ai.meta.com
 domain:ai.studio
 domain:aicode.googleapis.com
 domain:aida.googleapis.com
+domain:aidemos.meta.com
 domain:aisandbox-pa.googleapis.com
 domain:aistudio.google.com
 domain:algolia.net
@@ -127,6 +129,7 @@ domain:labstailwind.pa.googleapis.com
 domain:langchain.com
 domain:launchdarkly.com
 domain:liveperson.net
+domain:llama.com
 domain:lmstudio.ai
 domain:lovart.ai
 domain:lpsnmedia.net
@@ -214,6 +217,7 @@ domain:twttr.com
 domain:twttr.net
 domain:twvid.com
 domain:typesafe.ai
+domain:vibes.ai
 domain:vine.co
 domain:windsurf.build
 domain:windsurf.com

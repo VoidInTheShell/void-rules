@@ -1,12 +1,12 @@
 {
   "candidate_store": {
     "path": "generated/discovery/candidates.json.gz",
-    "sha256": "4fb750ca8b744ca219d1f67eb58d08b9a4d98fdcd0c5bb025e570ad19b232456",
-    "size": 260507,
-    "total": 5206
+    "sha256": "4c2491107a7557f6ba400161c7cd04f2531eba557854f1bd39d191b25219d7d9",
+    "size": 260963,
+    "total": 5214
   },
   "counts": {
-    "candidate": 5199,
+    "candidate": 5207,
     "registered": 7
   },
   "policy_sha256": "b0940936774eb94480446c357c73e91b7216e0a320030fb3257aa0339e3b1d84",
@@ -19,11 +19,11 @@
       "response_set_sha256": "4aafe26689b06b105be73fd700e65c89149676ff3d1b6fdeb6ec0aa216f1cd4a"
     },
     {
-      "candidates": 4572,
+      "candidates": 4580,
       "discoverer": "meta-companion-views",
       "endpoints": 4,
-      "matched_files": 11430,
-      "response_set_sha256": "bce86a86e388c57102b300b28f2810485b37511da04e1bea7bbf5d8c92cb1f7a"
+      "matched_files": 11450,
+      "response_set_sha256": "05f86522063a12cfa00b25f7d8e49dd0987d87ca6e7e4f5c7bd3dc5755aadb8c"
     }
   ],
   "stale_rejections": [],

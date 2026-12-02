@@ -6,61 +6,61 @@
   },
   "counts": {
     "by_action": {
-      "match": 276
+      "match": 280
     },
     "by_kind": {
       "domain": 41,
       "domain_keyword": 2,
-      "domain_suffix": 224,
+      "domain_suffix": 228,
       "ip_cidr": 8,
       "opaque_classical": 1
     },
     "protected": 9,
-    "total": 276
+    "total": 280
   },
   "description": "Mainstream global AI services from MetaCubeX and blackmatrix7 with local fallback roots.",
   "outputs": {
     "jsonl": {
       "path": "rules.jsonl.gz",
-      "represented_rules": 276,
-      "sha256": "4dab80be4afce9f66a9ff30099a0dea8c1658bca73188204b49735f7046568a0",
-      "size": 4918,
+      "represented_rules": 280,
+      "sha256": "467beba4019b817baae866fcc4a773eae9285bfb5702d6799873b9d691ea766c",
+      "size": 4970,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
       "path": "mihomo-classical.list",
-      "represented_rules": 276,
-      "sha256": "b2ffba2fb5ffb76903e03cb5883b17cd902a2ef25c9484de9883bcb2c24f6782",
-      "size": 8298,
+      "represented_rules": 280,
+      "sha256": "f3b3a586e41adebda3d0af202a6c4a2c5b78b67535653a0ddad07cbfc1155ba0",
+      "size": 8402,
       "skipped_rules": 0
     },
     "mihomo-classical-yaml": {
       "path": "mihomo-classical.yaml",
-      "represented_rules": 276,
-      "sha256": "25b2874f178d4a647b5bcd3b1edf35f587c23a9f36f524a255045938cb696a9d",
-      "size": 8859,
+      "represented_rules": 280,
+      "sha256": "ff2668493f6320846dd87f8fd00d7e5ff999b4bedf80198487ab32d0359baafb",
+      "size": 8971,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
       "compacted_rules": 2,
       "path": "mihomo-domain.mrs",
-      "represented_rules": 265,
-      "sha256": "3928d5b17b357ef62acb6cab006bfd88f9562c184ee0e9bc772a0e43bc38c5e7",
-      "size": 2783,
+      "represented_rules": 269,
+      "sha256": "461edc974d5987299ba4ee6db41e4982b46e4139fee3a960a735e56a28376bca",
+      "size": 2801,
       "skipped_rules": 11
     },
     "mihomo-domain-text": {
       "path": "mihomo-domain.list",
-      "represented_rules": 265,
-      "sha256": "f7e1f549e9c6c48c4992101ce1a25e8ca8a8f0407cf603ca1fe1cd887718dc73",
-      "size": 5037,
+      "represented_rules": 269,
+      "sha256": "fa1ee7a1b7684edef63192205eb5cdff2e0bfd421f8f2490cb6864b616e8fa13",
+      "size": 5093,
       "skipped_rules": 11
     },
     "mihomo-domain-yaml": {
       "path": "mihomo-domain.yaml",
-      "represented_rules": 265,
-      "sha256": "5d465a65db37517c7cb89c5c78875d36252834bbf6b6e63219988c4b37b5e7e5",
-      "size": 5576,
+      "represented_rules": 269,
+      "sha256": "ddc9fbcee7ef67c24fff98940984f79356dd9abfcf38c7cff17173f7dc4be09f",
+      "size": 5640,
       "skipped_rules": 11
     },
     "mihomo-ipcidr-mrs": {
@@ -68,27 +68,27 @@
       "represented_rules": 8,
       "sha256": "db9a157bcd9d7f315b00bf877a55af417f51186d6db9f87944b64299889c6f4a",
       "size": 112,
-      "skipped_rules": 268
+      "skipped_rules": 272
     },
     "mihomo-ipcidr-text": {
       "path": "mihomo-ipcidr.list",
       "represented_rules": 8,
       "sha256": "3edf79e59fef6c7c7848e612a52a233cbee97d3b812b123b88f7e1eecaa98f07",
       "size": 131,
-      "skipped_rules": 268
+      "skipped_rules": 272
     },
     "mihomo-ipcidr-yaml": {
       "path": "mihomo-ipcidr.yaml",
       "represented_rules": 8,
       "sha256": "694e92d2c9712e051a92b7589705c30bb19f60d033e1f2a7a24b7147eab90efc",
       "size": 156,
-      "skipped_rules": 268
+      "skipped_rules": 272
     },
     "plain-domain": {
       "path": "plain-domain.txt",
-      "represented_rules": 265,
-      "sha256": "f7e1f549e9c6c48c4992101ce1a25e8ca8a8f0407cf603ca1fe1cd887718dc73",
-      "size": 5037,
+      "represented_rules": 269,
+      "sha256": "fa1ee7a1b7684edef63192205eb5cdff2e0bfd421f8f2490cb6864b616e8fa13",
+      "size": 5093,
       "skipped_rules": 11
     },
     "plain-ip": {
@@ -96,13 +96,13 @@
       "represented_rules": 8,
       "sha256": "3edf79e59fef6c7c7848e612a52a233cbee97d3b812b123b88f7e1eecaa98f07",
       "size": 131,
-      "skipped_rules": 268
+      "skipped_rules": 272
     },
     "xray-domain-list": {
       "path": "xray-domain-list.txt",
-      "represented_rules": 267,
-      "sha256": "e69eb7d49b8f83075cf80d0f81316d56edccdab7fa53c6e6f4f75747548d314f",
-      "size": 6393,
+      "represented_rules": 271,
+      "sha256": "4ffcb88a6cb5bfc3262d3dd8a60467880f0e17c835880961c4b3f6b433b898d4",
+      "size": 6469,
       "skipped_rules": 9
     },
     "xray-geoip-dat": {
@@ -114,9 +114,9 @@
     },
     "xray-geosite-dat": {
       "path": "xray-geosite.dat",
-      "represented_rules": 267,
-      "sha256": "7a5c7008ab1ac0670fe7534d3592b987cca274a826ce7cea2df01a49d58fda8d",
-      "size": 5942,
+      "represented_rules": 271,
+      "sha256": "a61b92e200beb09e9c8feb775738551451e964fe8d085119eb3481255c50ed8b",
+      "size": 6010,
       "skipped_rules": 0
     }
   },
@@ -126,7 +126,7 @@
     "blackmatrix-claude": 3,
     "blackmatrix-openai": 35,
     "blackmatrix-twitter": 33,
-    "metacubex-ai-not-cn": 219,
+    "metacubex-ai-not-cn": 223,
     "overlay:ai": 9
   },
   "sources": [

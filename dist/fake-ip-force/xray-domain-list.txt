@@ -1098,6 +1098,7 @@ domain:ai-bank.ru
 domain:ai-sdk.dev
 domain:ai.com
 domain:ai.dev
+domain:ai.meta.com
 domain:ai.studio
 domain:ai7995.site
 domain:ai91porn.cc
@@ -1108,6 +1109,7 @@ domain:aicscience.com
 domain:aicu.cc
 domain:aida.googleapis.com
 domain:aidc.com.tw
+domain:aidemos.meta.com
 domain:aihub.top
 domain:aimei133.com
 domain:aimsciences.org
@@ -24486,6 +24488,7 @@ domain:viacomcbspressexpress.com
 domain:viber.co
 domain:viber.com
 domain:viber.me
+domain:vibes.ai
 domain:victimsofcommunism.org
 domain:vid.me
 domain:vidble.com
@@ -27435,7 +27438,6 @@ full:api.viu.now.com
 full:apkmirror.disqus.com
 full:apl-hamivideo.cdn.hinet.net
 full:apple-tv-plus-press.apple.com
-full:apple.com.akadns.net
 full:appleworldwidedeveloper.hb-api.omtrdc.net
 full:appleworldwidedeveloper.sc.omtrdc.net
 full:appsgenaiserver-pa.clients.google.com
@@ -27492,7 +27494,6 @@ full:clients1.google.com
 full:cloudaicompanion.googleapis.com
 full:cloudcode-pa.googleapis.com
 full:cloudsync-prod.s3.amazonaws.com
-full:configuration-lb.ls-apple.com.akadns.net
 full:copilot-proxy.githubusercontent.com
 full:copilot-telemetry-service.githubusercontent.com
 full:copilot-telemetry.githubusercontent.com
@@ -27793,7 +27794,6 @@ full:psg-int-eastus.cloudapp.net
 full:pubg1.battleye.com
 full:public-us-pingsx.api.clonoth.com
 full:publicca.googleapis.com
-full:push-apple.com.akadns.net
 full:pvr-hamivideo.cdn.hinet.net
 full:q676790b.pmhcjk.com
 full:qualcomm.sc.omtrdc.net
@@ -28112,7 +28112,6 @@ full:wwis-dubc1-vip96.adobe.com
 full:wwis-dubc1-vip97.adobe.com
 full:wwis-dubc1-vip98.adobe.com
 full:wwis-dubc1-vip99.adobe.com
-full:www-cdn.icloud.com.akadns.net
 full:www.microsoft.com
 full:www.quora.com.cdn.cloudflare.net
 full:xtls.github.io
