@@ -6,79 +6,79 @@
   },
   "counts": {
     "by_action": {
-      "match": 1333
+      "match": 1334
     },
     "by_kind": {
       "domain": 13,
       "domain_keyword": 1,
-      "domain_suffix": 1319
+      "domain_suffix": 1320
     },
     "protected": 34,
-    "total": 1333
+    "total": 1334
   },
   "description": "Global banks, payments, brokers, exchanges, crypto platforms, carriers and regional probes.",
   "outputs": {
     "jsonl": {
       "path": "rules.jsonl.gz",
-      "represented_rules": 1333,
-      "sha256": "28e2dd95538e744e1f78952a3a2ae000f6cd5e9c940251bcd44c9500fa9f4e16",
-      "size": 19200,
+      "represented_rules": 1334,
+      "sha256": "7524484dcfd6b39c8a4b674eb25a37e2fcef97ef32707750d57323793e2612a9",
+      "size": 19197,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
       "path": "mihomo-classical.list",
-      "represented_rules": 1333,
-      "sha256": "39e4e8499dcde0a3e4687d19a25cb95b64505a25311fe1baaf6ac65770069d3a",
-      "size": 35990,
+      "represented_rules": 1334,
+      "sha256": "bb77e6b3ad0c0f8c5ede6726ef6865e0770ce65e7307d5614b0df8ab73c1aa90",
+      "size": 36020,
       "skipped_rules": 0
     },
     "mihomo-classical-yaml": {
       "path": "mihomo-classical.yaml",
-      "represented_rules": 1333,
-      "sha256": "cd48d762d4393fe068b1c77780d09de018e9fb6c4c70efe764dbeb5ca1166221",
-      "size": 38665,
+      "represented_rules": 1334,
+      "sha256": "4968cefdb484e9774fa42a8d5e03d92f570a1f5312e236889843b5f9e8e20ccb",
+      "size": 38697,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
       "path": "mihomo-domain.mrs",
-      "represented_rules": 1332,
-      "sha256": "603c91dcee3c0359197091440846665900c6ef6044cba6b8fda367a912f6da94",
+      "represented_rules": 1333,
+      "sha256": "9ffd6b9b76d3ea86ee49e3d3c6ea28fd1fd5e3627c70de232f2ef287ec9c0265",
       "size": 10403,
       "skipped_rules": 1
     },
     "mihomo-domain-text": {
       "path": "mihomo-domain.list",
-      "represented_rules": 1332,
-      "sha256": "165e7b275898d2751c5058aa6183567a39128db117d7e57516bdcc0c873cc6ee",
-      "size": 20045,
+      "represented_rules": 1333,
+      "sha256": "dd01a8f953d8de6e81521fdda1410aa5122eb3c9950192c26d5257347e4812ad",
+      "size": 20063,
       "skipped_rules": 1
     },
     "mihomo-domain-yaml": {
       "path": "mihomo-domain.yaml",
-      "represented_rules": 1332,
-      "sha256": "1435077f08d7b5c69e36b667bc3ec32936419788496d70cb89c3bd6fdb05dfae",
-      "size": 22718,
+      "represented_rules": 1333,
+      "sha256": "65a7e485019c44ec58fb40c953f7cea6f66dba4adab85bf56c62dccea7ab3474",
+      "size": 22738,
       "skipped_rules": 1
     },
     "plain-domain": {
       "path": "plain-domain.txt",
-      "represented_rules": 1332,
-      "sha256": "165e7b275898d2751c5058aa6183567a39128db117d7e57516bdcc0c873cc6ee",
-      "size": 20045,
+      "represented_rules": 1333,
+      "sha256": "dd01a8f953d8de6e81521fdda1410aa5122eb3c9950192c26d5257347e4812ad",
+      "size": 20063,
       "skipped_rules": 1
     },
     "xray-domain-list": {
       "path": "xray-domain-list.txt",
-      "represented_rules": 1333,
-      "sha256": "4c3724f9c69898b504fd88327db838d0bda6ebfb6e524f0c03cdfdbc638b0bd9",
-      "size": 26724,
+      "represented_rules": 1334,
+      "sha256": "b16870bb50043e554986bed9c1e931decf852e5a339556906110e50f656f148d",
+      "size": 26747,
       "skipped_rules": 0
     },
     "xray-geosite-dat": {
       "path": "xray-geosite.dat",
-      "represented_rules": 1333,
-      "sha256": "0e5e0c3f081387b8b5764038f5b302b3783fdf05383bcb3cd376fee928f63bcb",
-      "size": 24107,
+      "represented_rules": 1334,
+      "sha256": "b4c3f49fd6c600cffab04f1e190f20475e07db050fd0da7aa500fbbc075144bb",
+      "size": 24128,
       "skipped_rules": 0
     }
   },
@@ -86,7 +86,7 @@
   "rulesets": [],
   "source_contributions": {
     "metacubex-cryptocurrency": 241,
-    "metacubex-finance": 663,
+    "metacubex-finance": 664,
     "overlay:cross-border-finance": 34,
     "void-finance-fallback": 476
   },

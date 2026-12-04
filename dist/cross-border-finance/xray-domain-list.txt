@@ -866,6 +866,7 @@ domain:paypal.me
 domain:paypalobjects.com
 domain:paypay-bank.co.jp
 domain:paytm.com
+domain:payzonaecom.com
 domain:personal.com.ar
 domain:pervbank.ru
 domain:phantom.app

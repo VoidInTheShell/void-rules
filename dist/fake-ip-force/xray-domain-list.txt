@@ -18629,6 +18629,7 @@ domain:paytm.com
 domain:paywb.com
 domain:paywb.ru
 domain:payypal.com
+domain:payzonaecom.com
 domain:pbabes.com
 domain:pbiwebcontent.cn
 domain:pbjar1205.pro
@@ -26781,6 +26782,7 @@ domain:yazhouse8.com
 domain:yb-payment.ru
 domain:yccdn.ru
 domain:yclients.com
+domain:yclients.ru
 domain:ycombinator.com
 domain:ydb.tech
 domain:ydn.com.tw

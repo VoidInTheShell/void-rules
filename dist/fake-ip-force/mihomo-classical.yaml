@@ -19383,6 +19383,7 @@ payload:
 - DOMAIN-SUFFIX,paywb.com
 - DOMAIN-SUFFIX,paywb.ru
 - DOMAIN-SUFFIX,payypal.com
+- DOMAIN-SUFFIX,payzonaecom.com
 - DOMAIN-SUFFIX,pbabes.com
 - DOMAIN-SUFFIX,pbiwebcontent.cn
 - DOMAIN-SUFFIX,pbjar1205.pro
@@ -27535,6 +27536,7 @@ payload:
 - DOMAIN-SUFFIX,yb-payment.ru
 - DOMAIN-SUFFIX,yccdn.ru
 - DOMAIN-SUFFIX,yclients.com
+- DOMAIN-SUFFIX,yclients.ru
 - DOMAIN-SUFFIX,ycombinator.com
 - DOMAIN-SUFFIX,ydb.tech
 - DOMAIN-SUFFIX,ydn.com.tw

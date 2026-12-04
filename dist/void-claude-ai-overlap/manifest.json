@@ -38,8 +38,8 @@
     "jsonl": {
       "path": "rules.jsonl.gz",
       "represented_rules": 30,
-      "sha256": "f1d3ea3f7b29536d876a6dfdfd678878a72eb27f4e9cbc7be36a9ab044a70525",
-      "size": 1517,
+      "sha256": "c7b93ee46b786db803d696f4d4052192ffbe6669b83d9bc0b860bf02239c9930",
+      "size": 1504,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
