@@ -6,83 +6,83 @@
   },
   "counts": {
     "by_action": {
-      "fake_ip_force": 28191
+      "fake_ip_force": 28203
     },
     "by_kind": {
-      "domain": 734,
+      "domain": 736,
       "domain_keyword": 19,
-      "domain_suffix": 27390,
+      "domain_suffix": 27400,
       "ip_cidr": 32,
       "opaque_classical": 2,
       "process_name": 14
     },
     "protected": 71,
-    "total": 28191
+    "total": 28203
   },
   "description": "Proxy-oriented names that receive Fake-IP after real-IP compatibility exceptions.",
   "outputs": {
     "jsonl": {
       "path": "rules.jsonl.gz",
-      "represented_rules": 28191,
-      "sha256": "a819d7b35e074482f649cd40ac5c95be26c1905c05b35aa572539a146d3ce54d",
-      "size": 460048,
+      "represented_rules": 28203,
+      "sha256": "9f6c2bfffc0a7a69c36e044fae9fb70c6aebfc83a1f2d6bd01388110ccf312cf",
+      "size": 460562,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
       "path": "mihomo-classical.list",
-      "represented_rules": 28191,
-      "sha256": "01cf7426a1e3b296dbca66f1630e7fcf806f672d82154e568deef0e8b53d4455",
-      "size": 808014,
+      "represented_rules": 28203,
+      "sha256": "5d2e1d869d8d72b99149f2e2ae800a063228ff71507b7e9d26ebc5f28055440b",
+      "size": 808405,
       "skipped_rules": 0
     },
     "mihomo-classical-yaml": {
       "path": "mihomo-classical.yaml",
-      "represented_rules": 28191,
-      "sha256": "faafecbde58bab17a92f62dd1584b447ef419bea7ef1285453f43073c1a108f8",
-      "size": 864405,
+      "represented_rules": 28203,
+      "sha256": "51afabcd475e349e68bce241fa46c65df356420c7847dbe1bc7777cf2ec70d0a",
+      "size": 864820,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
       "compacted_rules": 16,
       "path": "mihomo-domain.mrs",
-      "represented_rules": 28124,
-      "sha256": "445863114fab99c70c31d866e355c8bc86a9a09d9708f7c4afb50efa41d452b5",
-      "size": 204260,
+      "represented_rules": 28136,
+      "sha256": "f232e68eb3d868adf505b7a7f90e0ee75f6494fe77de8ce1182cf7b51a01333b",
+      "size": 204410,
       "skipped_rules": 67
     },
     "mihomo-domain-text": {
       "path": "mihomo-domain.list",
-      "represented_rules": 28124,
-      "sha256": "05e46d44785aef1cdbf0bf57befb57367687240d422f0ae007c3a6e650103bcd",
-      "size": 472469,
+      "represented_rules": 28136,
+      "sha256": "182e44df124e3c009dcbaf6c81776568329d50a17e7894dc025cb5222c39dbc5",
+      "size": 472726,
       "skipped_rules": 67
     },
     "mihomo-domain-yaml": {
       "path": "mihomo-domain.yaml",
-      "represented_rules": 28124,
-      "sha256": "99e2f8ceb8c20a25ec7aaba1a2213d5a5752412c1d886acb8da12ca1a5486f95",
-      "size": 528726,
+      "represented_rules": 28136,
+      "sha256": "490097d3936b5bf355a27cfe10e34dda8cd39aed710178a841002a24caf574b0",
+      "size": 529007,
       "skipped_rules": 67
     },
     "plain-domain": {
       "path": "plain-domain.txt",
-      "represented_rules": 28124,
-      "sha256": "05e46d44785aef1cdbf0bf57befb57367687240d422f0ae007c3a6e650103bcd",
-      "size": 472469,
+      "represented_rules": 28136,
+      "sha256": "182e44df124e3c009dcbaf6c81776568329d50a17e7894dc025cb5222c39dbc5",
+      "size": 472726,
       "skipped_rules": 67
     },
     "xray-domain-list": {
       "path": "xray-domain-list.txt",
-      "represented_rules": 28143,
-      "sha256": "5ae75a3b7c5c8bb7ef3c75dbb0ac290f90337dc66d1d2bc899c532265f24c32d",
-      "size": 613413,
+      "represented_rules": 28155,
+      "sha256": "971a95516798f372afb5d25b76492b69814f4e408299050d2d1bc115b730512c",
+      "size": 613730,
       "skipped_rules": 48
     },
     "xray-geosite-dat": {
       "path": "xray-geosite.dat",
-      "represented_rules": 28143,
-      "sha256": "9b1135d147ec0e0f0700b7542530b3789c8baf1350b61e9905e7a29cb11cb2dc",
-      "size": 558557,
+      "represented_rules": 28155,
+      "sha256": "3aeec8c06b1a19e11795c46e79aced21fe5ef4bce804a37a0da328f527371126",
+      "size": 558854,
       "skipped_rules": 0
     }
   },
@@ -104,12 +104,12 @@
     "blackmatrix-microsoft": 667,
     "blackmatrix-openai": 35,
     "blackmatrix-twitter": 33,
-    "loyalsoldier-gfw": 4483,
-    "metacubex-ai-not-cn": 223,
+    "loyalsoldier-gfw": 4486,
+    "metacubex-ai-not-cn": 227,
     "metacubex-anthropic": 21,
-    "metacubex-cryptocurrency": 241,
+    "metacubex-cryptocurrency": 247,
     "metacubex-finance": 664,
-    "metacubex-geolocation-not-cn": 27132,
+    "metacubex-geolocation-not-cn": 27137,
     "overlay:ai": 9,
     "overlay:cross-border-finance": 34,
     "overlay:fake-ip-force": 16,

@@ -75,7 +75,7 @@
             "value": "38.190.225.166/32"
           }
         ],
-        "represented": 259324,
+        "represented": 259675,
         "skipped": 13,
         "skipped_by_kind": {
           "ip_cidr": 13
@@ -83,19 +83,19 @@
       },
       "jsonl": {
         "examples": [],
-        "represented": 259337,
+        "represented": 259688,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-text": {
         "examples": [],
-        "represented": 259337,
+        "represented": 259688,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-yaml": {
         "examples": [],
-        "represented": 259337,
+        "represented": 259688,
         "skipped": 0,
         "skipped_by_kind": {}
       },
@@ -192,7 +192,7 @@
             "value": "38.190.225.166/32"
           }
         ],
-        "represented": 259319,
+        "represented": 259670,
         "skipped": 18,
         "skipped_by_kind": {
           "domain_keyword": 5,
@@ -292,7 +292,7 @@
             "value": "38.190.225.166/32"
           }
         ],
-        "represented": 259319,
+        "represented": 259670,
         "skipped": 18,
         "skipped_by_kind": {
           "domain_keyword": 5,
@@ -392,7 +392,7 @@
             "value": "38.190.225.166/32"
           }
         ],
-        "represented": 259319,
+        "represented": 259670,
         "skipped": 18,
         "skipped_by_kind": {
           "domain_keyword": 5,
@@ -903,11 +903,11 @@
           }
         ],
         "represented": 13,
-        "skipped": 259324,
+        "skipped": 259675,
         "skipped_by_kind": {
-          "domain": 1123,
+          "domain": 1125,
           "domain_keyword": 5,
-          "domain_suffix": 258196
+          "domain_suffix": 258545
         }
       },
       "mihomo-ipcidr-text": {
@@ -1414,11 +1414,11 @@
           }
         ],
         "represented": 13,
-        "skipped": 259324,
+        "skipped": 259675,
         "skipped_by_kind": {
-          "domain": 1123,
+          "domain": 1125,
           "domain_keyword": 5,
-          "domain_suffix": 258196
+          "domain_suffix": 258545
         }
       },
       "mihomo-ipcidr-yaml": {
@@ -1925,11 +1925,11 @@
           }
         ],
         "represented": 13,
-        "skipped": 259324,
+        "skipped": 259675,
         "skipped_by_kind": {
-          "domain": 1123,
+          "domain": 1125,
           "domain_keyword": 5,
-          "domain_suffix": 258196
+          "domain_suffix": 258545
         }
       },
       "plain-domain": {
@@ -2025,7 +2025,7 @@
             "value": "38.190.225.166/32"
           }
         ],
-        "represented": 259319,
+        "represented": 259670,
         "skipped": 18,
         "skipped_by_kind": {
           "domain_keyword": 5,
@@ -2536,11 +2536,11 @@
           }
         ],
         "represented": 13,
-        "skipped": 259324,
+        "skipped": 259675,
         "skipped_by_kind": {
-          "domain": 1123,
+          "domain": 1125,
           "domain_keyword": 5,
-          "domain_suffix": 258196
+          "domain_suffix": 258545
         }
       },
       "xray-domain-list": {
@@ -2611,7 +2611,7 @@
             "value": "38.190.225.166/32"
           }
         ],
-        "represented": 259324,
+        "represented": 259675,
         "skipped": 13,
         "skipped_by_kind": {
           "ip_cidr": 13
@@ -2625,7 +2625,7 @@
       },
       "xray-geosite-dat": {
         "examples": [],
-        "represented": 259324,
+        "represented": 259675,
         "skipped": 0,
         "skipped_by_kind": {}
       }
@@ -2635,19 +2635,19 @@
     "outputs": {
       "jsonl": {
         "examples": [],
-        "represented": 280,
+        "represented": 284,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-text": {
         "examples": [],
-        "represented": 280,
+        "represented": 284,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-yaml": {
         "examples": [],
-        "represented": 280,
+        "represented": 284,
         "skipped": 0,
         "skipped_by_kind": {}
       },
@@ -2709,7 +2709,7 @@
             "value": "IP-ASN,20473,no-resolve"
           }
         ],
-        "represented": 269,
+        "represented": 273,
         "skipped": 11,
         "skipped_by_kind": {
           "domain_keyword": 2,
@@ -2775,7 +2775,7 @@
             "value": "IP-ASN,20473,no-resolve"
           }
         ],
-        "represented": 269,
+        "represented": 273,
         "skipped": 11,
         "skipped_by_kind": {
           "domain_keyword": 2,
@@ -2841,7 +2841,7 @@
             "value": "IP-ASN,20473,no-resolve"
           }
         ],
-        "represented": 269,
+        "represented": 273,
         "skipped": 11,
         "skipped_by_kind": {
           "domain_keyword": 2,
@@ -2979,6 +2979,16 @@
           {
             "kind": "domain",
             "reason": "not representable",
+            "value": "o207216.ingest.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
+            "value": "o207216.ingest.us.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
             "value": "o33249.ingest.sentry.io"
           },
           {
@@ -3340,24 +3350,14 @@
             "kind": "domain_suffix",
             "reason": "not representable",
             "value": "coderabbit.gallery.vsassets.io"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.ai"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.com"
           }
         ],
         "represented": 8,
-        "skipped": 272,
+        "skipped": 276,
         "skipped_by_kind": {
-          "domain": 41,
+          "domain": 43,
           "domain_keyword": 2,
-          "domain_suffix": 228,
+          "domain_suffix": 230,
           "opaque_classical": 1
         }
       },
@@ -3491,6 +3491,16 @@
           {
             "kind": "domain",
             "reason": "not representable",
+            "value": "o207216.ingest.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
+            "value": "o207216.ingest.us.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
             "value": "o33249.ingest.sentry.io"
           },
           {
@@ -3852,24 +3862,14 @@
             "kind": "domain_suffix",
             "reason": "not representable",
             "value": "coderabbit.gallery.vsassets.io"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.ai"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.com"
           }
         ],
         "represented": 8,
-        "skipped": 272,
+        "skipped": 276,
         "skipped_by_kind": {
-          "domain": 41,
+          "domain": 43,
           "domain_keyword": 2,
-          "domain_suffix": 228,
+          "domain_suffix": 230,
           "opaque_classical": 1
         }
       },
@@ -4003,6 +4003,16 @@
           {
             "kind": "domain",
             "reason": "not representable",
+            "value": "o207216.ingest.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
+            "value": "o207216.ingest.us.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
             "value": "o33249.ingest.sentry.io"
           },
           {
@@ -4364,24 +4374,14 @@
             "kind": "domain_suffix",
             "reason": "not representable",
             "value": "coderabbit.gallery.vsassets.io"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.ai"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.com"
           }
         ],
         "represented": 8,
-        "skipped": 272,
+        "skipped": 276,
         "skipped_by_kind": {
-          "domain": 41,
+          "domain": 43,
           "domain_keyword": 2,
-          "domain_suffix": 228,
+          "domain_suffix": 230,
           "opaque_classical": 1
         }
       },
@@ -4443,7 +4443,7 @@
             "value": "IP-ASN,20473,no-resolve"
           }
         ],
-        "represented": 269,
+        "represented": 273,
         "skipped": 11,
         "skipped_by_kind": {
           "domain_keyword": 2,
@@ -4581,6 +4581,16 @@
           {
             "kind": "domain",
             "reason": "not representable",
+            "value": "o207216.ingest.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
+            "value": "o207216.ingest.us.sentry.io"
+          },
+          {
+            "kind": "domain",
+            "reason": "not representable",
             "value": "o33249.ingest.sentry.io"
           },
           {
@@ -4942,24 +4952,14 @@
             "kind": "domain_suffix",
             "reason": "not representable",
             "value": "coderabbit.gallery.vsassets.io"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.ai"
-          },
-          {
-            "kind": "domain_suffix",
-            "reason": "not representable",
-            "value": "cohere.com"
           }
         ],
         "represented": 8,
-        "skipped": 272,
+        "skipped": 276,
         "skipped_by_kind": {
-          "domain": 41,
+          "domain": 43,
           "domain_keyword": 2,
-          "domain_suffix": 228,
+          "domain_suffix": 230,
           "opaque_classical": 1
         }
       },
@@ -5011,7 +5011,7 @@
             "value": "IP-ASN,20473,no-resolve"
           }
         ],
-        "represented": 271,
+        "represented": 275,
         "skipped": 9,
         "skipped_by_kind": {
           "ip_cidr": 8,
@@ -5026,7 +5026,7 @@
       },
       "xray-geosite-dat": {
         "examples": [],
-        "represented": 271,
+        "represented": 275,
         "skipped": 0,
         "skipped_by_kind": {}
       }
@@ -5036,19 +5036,19 @@
     "outputs": {
       "jsonl": {
         "examples": [],
-        "represented": 1334,
+        "represented": 1339,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-text": {
         "examples": [],
-        "represented": 1334,
+        "represented": 1339,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-yaml": {
         "examples": [],
-        "represented": 1334,
+        "represented": 1339,
         "skipped": 0,
         "skipped_by_kind": {}
       },
@@ -5060,7 +5060,7 @@
             "value": "plasma-one"
           }
         ],
-        "represented": 1333,
+        "represented": 1338,
         "skipped": 1,
         "skipped_by_kind": {
           "domain_keyword": 1
@@ -5074,7 +5074,7 @@
             "value": "plasma-one"
           }
         ],
-        "represented": 1333,
+        "represented": 1338,
         "skipped": 1,
         "skipped_by_kind": {
           "domain_keyword": 1
@@ -5088,7 +5088,7 @@
             "value": "plasma-one"
           }
         ],
-        "represented": 1333,
+        "represented": 1338,
         "skipped": 1,
         "skipped_by_kind": {
           "domain_keyword": 1
@@ -5102,7 +5102,7 @@
             "value": "plasma-one"
           }
         ],
-        "represented": 1333,
+        "represented": 1338,
         "skipped": 1,
         "skipped_by_kind": {
           "domain_keyword": 1
@@ -5110,13 +5110,13 @@
       },
       "xray-domain-list": {
         "examples": [],
-        "represented": 1334,
+        "represented": 1339,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "xray-geosite-dat": {
         "examples": [],
-        "represented": 1334,
+        "represented": 1339,
         "skipped": 0,
         "skipped_by_kind": {}
       }
@@ -6974,19 +6974,19 @@
     "outputs": {
       "jsonl": {
         "examples": [],
-        "represented": 28191,
+        "represented": 28203,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-text": {
         "examples": [],
-        "represented": 28191,
+        "represented": 28203,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-classical-yaml": {
         "examples": [],
-        "represented": 28191,
+        "represented": 28203,
         "skipped": 0,
         "skipped_by_kind": {}
       },
@@ -7328,7 +7328,7 @@
             "value": "cowork-svc.exe"
           }
         ],
-        "represented": 28124,
+        "represented": 28136,
         "skipped": 67,
         "skipped_by_kind": {
           "domain_keyword": 19,
@@ -7675,7 +7675,7 @@
             "value": "cowork-svc.exe"
           }
         ],
-        "represented": 28124,
+        "represented": 28136,
         "skipped": 67,
         "skipped_by_kind": {
           "domain_keyword": 19,
@@ -8022,7 +8022,7 @@
             "value": "cowork-svc.exe"
           }
         ],
-        "represented": 28124,
+        "represented": 28136,
         "skipped": 67,
         "skipped_by_kind": {
           "domain_keyword": 19,
@@ -8369,7 +8369,7 @@
             "value": "cowork-svc.exe"
           }
         ],
-        "represented": 28124,
+        "represented": 28136,
         "skipped": 67,
         "skipped_by_kind": {
           "domain_keyword": 19,
@@ -8621,7 +8621,7 @@
             "value": "cowork-svc.exe"
           }
         ],
-        "represented": 28143,
+        "represented": 28155,
         "skipped": 48,
         "skipped_by_kind": {
           "ip_cidr": 32,
@@ -8631,7 +8631,7 @@
       },
       "xray-geosite-dat": {
         "examples": [],
-        "represented": 28143,
+        "represented": 28155,
         "skipped": 0,
         "skipped_by_kind": {}
       }
@@ -11594,37 +11594,37 @@
     "outputs": {
       "jsonl": {
         "examples": [],
-        "represented": 30,
+        "represented": 32,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-domain-mrs": {
         "examples": [],
-        "represented": 30,
+        "represented": 32,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-domain-text": {
         "examples": [],
-        "represented": 30,
+        "represented": 32,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "mihomo-domain-yaml": {
         "examples": [],
-        "represented": 30,
+        "represented": 32,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "plain-domain": {
         "examples": [],
-        "represented": 30,
+        "represented": 32,
         "skipped": 0,
         "skipped_by_kind": {}
       },
       "xray-domain-list": {
         "examples": [],
-        "represented": 30,
+        "represented": 32,
         "skipped": 0,
         "skipped_by_kind": {}
       }

@@ -4987,7 +4987,9 @@ payload:
 - +.bybit.cloud
 - +.bybit.com
 - +.bybit.eu
+- +.bybit.kz
 - +.bybit.nl
+- +.bybit.org
 - +.bybitglobal.com
 - +.bycbe.com
 - +.bycsi.com
@@ -9131,7 +9133,9 @@ payload:
 - +.fetnet.net
 - +.ff.im
 - +.ffacebook.com
+- +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 - +.ffddff.com
+- +.ffe390afd658c19dcbf707e0597b846d.de
 - +.fffdm.com
 - +.fffucked.com
 - +.fflick.com
@@ -18122,6 +18126,7 @@ payload:
 - +.openai.org
 - +.openaiapi-site.azureedge.net
 - +.openaicom.imgix.net
+- +.openaimerge.com
 - +.openamt.com
 - +.openapi-quote.longbridge.cn
 - +.openapi-trade.longbridge.cn
@@ -19825,6 +19830,7 @@ payload:
 - +.qcomgeo2.com
 - +.qctconnect.com
 - +.qdiehzz7.me
+- +.qgcmz.com
 - +.qgirl.com.tw
 - +.qi-gong.me
 - +.qianbai.tw
@@ -20921,6 +20927,7 @@ payload:
 - +.search.com
 - +.search.xxx
 - +.search.yahoo.co.jp
+- +.searchgpt.com
 - +.searchlightpictures.com
 - +.searx.me
 - +.seasidestory.tokyo
@@ -25197,6 +25204,7 @@ payload:
 - +.waccas.com
 - +.wadax.ne.jp
 - +.waffle1999.com
+- +.waifulabs.com
 - +.waildberies.ru
 - +.wainao.me
 - +.waisongcha.com
@@ -25821,6 +25829,7 @@ payload:
 - +.wsjplus.com
 - +.wsjshop.com
 - +.wsjwine.com
+- +.wsot2022.com
 - +.wtfpass.com
 - +.wtfpeople.com
 - +.wtmobile.com
@@ -26207,6 +26216,7 @@ payload:
 - +.xn--ruq8a011kt6y.xn--hxt814e
 - +.xn--sgt856gbjl.cc
 - +.xn--sjqr38j.com
+- +.xn--tiq30f9x7a5ym3tz.com
 - +.xn--tkry91n.com
 - +.xn--u2u927b.com
 - +.xn--ubt498knmf.com
@@ -27738,6 +27748,8 @@ payload:
 - nvidia.custhelp.com
 - nvidia.tt.omtrdc.net
 - o1158394.ingest.us.sentry.io
+- o207216.ingest.sentry.io
+- o207216.ingest.us.sentry.io
 - o33249.ingest.sentry.io
 - o33249.ingest.us.sentry.io
 - ocsp.microsoft.com

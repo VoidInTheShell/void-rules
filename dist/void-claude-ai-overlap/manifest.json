@@ -15,14 +15,14 @@
   },
   "counts": {
     "by_action": {
-      "match": 30
+      "match": 32
     },
     "by_kind": {
-      "domain": 8,
+      "domain": 10,
       "domain_suffix": 22
     },
     "protected": 4,
-    "total": 30
+    "total": 32
   },
   "description": "Intersect domain coverage from the generated Claude and AI rule sets, for ordered Claude DNS precedence.",
   "intersect_rulesets": [
@@ -37,44 +37,44 @@
   "outputs": {
     "jsonl": {
       "path": "rules.jsonl.gz",
-      "represented_rules": 30,
-      "sha256": "c7b93ee46b786db803d696f4d4052192ffbe6669b83d9bc0b860bf02239c9930",
-      "size": 1504,
+      "represented_rules": 32,
+      "sha256": "c179e5d05ac8681148735affb622d0284e66b12fd120e1b67dbc0d5c38300141",
+      "size": 1528,
       "skipped_rules": 0
     },
     "mihomo-domain-mrs": {
       "path": "mihomo-domain.mrs",
-      "represented_rules": 30,
-      "sha256": "5b90117489310a44c311079bd0674de8cd33f3766681a6a9c8f31f3db55f47a4",
-      "size": 455,
+      "represented_rules": 32,
+      "sha256": "7487a11b6a2ed784d281a1172ee6be9d37d53d2b54eaa1e18c89d6d7f5c4bd1a",
+      "size": 471,
       "skipped_rules": 0
     },
     "mihomo-domain-text": {
       "path": "mihomo-domain.list",
-      "represented_rules": 30,
-      "sha256": "3e3bb03ecf470372ab521067cc1375fb300e0ca0c15430692231f377489293a1",
-      "size": 567,
+      "represented_rules": 32,
+      "sha256": "b6c34b822ff606b8c554e42cfd16263663b4579e20b8f9cfefd92450837b534d",
+      "size": 620,
       "skipped_rules": 0
     },
     "mihomo-domain-yaml": {
       "path": "mihomo-domain.yaml",
-      "represented_rules": 30,
-      "sha256": "7fb011787cb78c0e56fd7c667fe02e91f41c238a14e403325b1ca9fa503e0745",
-      "size": 636,
+      "represented_rules": 32,
+      "sha256": "088f39e7247a96fd197419e23295c2d1ebd84037b595f771d450f65b565fb3e5",
+      "size": 693,
       "skipped_rules": 0
     },
     "plain-domain": {
       "path": "plain-domain.txt",
-      "represented_rules": 30,
-      "sha256": "3e3bb03ecf470372ab521067cc1375fb300e0ca0c15430692231f377489293a1",
-      "size": 567,
+      "represented_rules": 32,
+      "sha256": "b6c34b822ff606b8c554e42cfd16263663b4579e20b8f9cfefd92450837b534d",
+      "size": 620,
       "skipped_rules": 0
     },
     "xray-domain-list": {
       "path": "xray-domain-list.txt",
-      "represented_rules": 30,
-      "sha256": "37e1c582cea1a4d915a1f816b7f01fb8dd96399ab0177f0d10bbb60c631b5915",
-      "size": 717,
+      "represented_rules": 32,
+      "sha256": "2503c6c7507c93c1917f9f65895ea8bee347d6619aaf26db0479959070ab7cc2",
+      "size": 780,
       "skipped_rules": 0
     }
   },
@@ -83,10 +83,10 @@
   "source_contributions": {
     "blackmatrix-claude": 4,
     "blackmatrix-openai": 6,
-    "metacubex-ai-not-cn": 24,
+    "metacubex-ai-not-cn": 26,
     "metacubex-anthropic": 21,
     "overlay:ai": 4,
-    "vpsdance-anthropic": 28,
+    "vpsdance-anthropic": 30,
     "xiaolai-anthropic": 7
   },
   "sources": [],

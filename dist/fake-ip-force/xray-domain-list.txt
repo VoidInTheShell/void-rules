@@ -4986,7 +4986,9 @@ domain:bybit.biz
 domain:bybit.cloud
 domain:bybit.com
 domain:bybit.eu
+domain:bybit.kz
 domain:bybit.nl
+domain:bybit.org
 domain:bybitglobal.com
 domain:bycbe.com
 domain:bycsi.com
@@ -9130,7 +9132,9 @@ domain:fetlife.com
 domain:fetnet.net
 domain:ff.im
 domain:ffacebook.com
+domain:ffbbbdc6d3c353211fe2ba39c9f744cd.com
 domain:ffddff.com
+domain:ffe390afd658c19dcbf707e0597b846d.de
 domain:fffdm.com
 domain:fffucked.com
 domain:fflick.com
@@ -18121,6 +18125,7 @@ domain:openai.com.cdn.cloudflare.net
 domain:openai.org
 domain:openaiapi-site.azureedge.net
 domain:openaicom.imgix.net
+domain:openaimerge.com
 domain:openamt.com
 domain:openapi-quote.longbridge.cn
 domain:openapi-trade.longbridge.cn
@@ -19824,6 +19829,7 @@ domain:qcmod.xyz
 domain:qcomgeo2.com
 domain:qctconnect.com
 domain:qdiehzz7.me
+domain:qgcmz.com
 domain:qgirl.com.tw
 domain:qi-gong.me
 domain:qianbai.tw
@@ -20920,6 +20926,7 @@ domain:search.aol.com
 domain:search.com
 domain:search.xxx
 domain:search.yahoo.co.jp
+domain:searchgpt.com
 domain:searchlightpictures.com
 domain:searx.me
 domain:seasidestory.tokyo
@@ -25196,6 +25203,7 @@ domain:waa.tw
 domain:waccas.com
 domain:wadax.ne.jp
 domain:waffle1999.com
+domain:waifulabs.com
 domain:waildberies.ru
 domain:wainao.me
 domain:waisongcha.com
@@ -25820,6 +25828,7 @@ domain:wsjmediakit.com
 domain:wsjplus.com
 domain:wsjshop.com
 domain:wsjwine.com
+domain:wsot2022.com
 domain:wtfpass.com
 domain:wtfpeople.com
 domain:wtmobile.com
@@ -26206,6 +26215,7 @@ domain:xn--r8jwklh769hk43amcfoyl3z3a.com
 domain:xn--ruq8a011kt6y.xn--hxt814e
 domain:xn--sgt856gbjl.cc
 domain:xn--sjqr38j.com
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--tkry91n.com
 domain:xn--u2u927b.com
 domain:xn--ubt498knmf.com
@@ -27737,6 +27747,8 @@ full:nurofensk-prod-env.eu-west-1.elasticbeanstalk.com
 full:nvidia.custhelp.com
 full:nvidia.tt.omtrdc.net
 full:o1158394.ingest.us.sentry.io
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
 full:o33249.ingest.sentry.io
 full:o33249.ingest.us.sentry.io
 full:ocsp.microsoft.com

@@ -221,7 +221,9 @@ domain:bybit.biz
 domain:bybit.cloud
 domain:bybit.com
 domain:bybit.eu
+domain:bybit.kz
 domain:bybit.nl
+domain:bybit.org
 domain:bybitglobal.com
 domain:bycbe.com
 domain:bycsi.com
@@ -399,6 +401,8 @@ domain:fantom.network
 domain:fasset.com
 domain:fastweb.it
 domain:fetnet.net
+domain:ffbbbdc6d3c353211fe2ba39c9f744cd.com
+domain:ffe390afd658c19dcbf707e0597b846d.de
 domain:fiat24.com
 domain:fibank.bg
 domain:fidelity.com
@@ -1272,6 +1276,7 @@ domain:wisekey.com.hk
 domain:wom.cl
 domain:worldpay.com
 domain:worldremit.com
+domain:wsot2022.com
 domain:wynd.network
 domain:wyndlabs.ai
 domain:xapo.com

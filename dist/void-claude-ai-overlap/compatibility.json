@@ -2,37 +2,37 @@
   "outputs": {
     "jsonl": {
       "examples": [],
-      "represented": 30,
+      "represented": 32,
       "skipped": 0,
       "skipped_by_kind": {}
     },
     "mihomo-domain-mrs": {
       "examples": [],
-      "represented": 30,
+      "represented": 32,
       "skipped": 0,
       "skipped_by_kind": {}
     },
     "mihomo-domain-text": {
       "examples": [],
-      "represented": 30,
+      "represented": 32,
       "skipped": 0,
       "skipped_by_kind": {}
     },
     "mihomo-domain-yaml": {
       "examples": [],
-      "represented": 30,
+      "represented": 32,
       "skipped": 0,
       "skipped_by_kind": {}
     },
     "plain-domain": {
       "examples": [],
-      "represented": 30,
+      "represented": 32,
       "skipped": 0,
       "skipped_by_kind": {}
     },
     "xray-domain-list": {
       "examples": [],
-      "represented": 30,
+      "represented": 32,
       "skipped": 0,
       "skipped_by_kind": {}
     }
