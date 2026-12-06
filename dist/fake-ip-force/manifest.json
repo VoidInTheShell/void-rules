@@ -24,8 +24,8 @@
     "jsonl": {
       "path": "rules.jsonl.gz",
       "represented_rules": 28203,
-      "sha256": "9f6c2bfffc0a7a69c36e044fae9fb70c6aebfc83a1f2d6bd01388110ccf312cf",
-      "size": 460562,
+      "sha256": "304bb648cc7358b8f3a50d811935ea0ba2b307e6957379af79d700c320a6c3ed",
+      "size": 460484,
       "skipped_rules": 0
     },
     "mihomo-classical-text": {
@@ -109,7 +109,7 @@
     "metacubex-anthropic": 21,
     "metacubex-cryptocurrency": 247,
     "metacubex-finance": 664,
-    "metacubex-geolocation-not-cn": 27137,
+    "metacubex-geolocation-not-cn": 27143,
     "overlay:ai": 9,
     "overlay:cross-border-finance": 34,
     "overlay:fake-ip-force": 16,
