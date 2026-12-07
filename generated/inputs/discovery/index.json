@@ -4,36 +4,36 @@
       "metadata": {
         "url": "https://card.lengziyu.cn/api/cards?limit=1000&offset=500"
       },
-      "sha256": "e7a7ce5569cfd348794ef0ee58f20f56c2a12abb0614f38fcf920d9d6b3fea1b",
-      "size": 95278
+      "sha256": "8010ab575b029f386256825330f249a9ddf933b7c543e36d53f83284cfc16b6a",
+      "size": 96660
     },
     "cross-border-card-catalog-d5430f40f63ef261": {
       "metadata": {
         "url": "https://card.lengziyu.cn/api/cards?limit=1000&offset=0"
       },
-      "sha256": "d758c59526fb720ff753a5a4792cfa5b3a43976dba5354008d0719ea28bee49a",
-      "size": 316205
+      "sha256": "946e8b453efc04d195584c46ebe1063b599a150c8ba999cc2d070fd6e125d43d",
+      "size": 317621
     },
     "meta-companion-views-2cd1c768dd0e63c2": {
       "metadata": {
         "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/meta"
       },
-      "sha256": "2a390bb058968f94e0de505b371e8bae0b86fb672dab81095c69c1ae76da3976",
+      "sha256": "461bf4545fc860c8076a0b5875dc31f422c8fd6f4135012f290fc8a137a59326",
       "size": 816
     },
-    "meta-companion-views-66ea4d19221d34ec": {
+    "meta-companion-views-4d0620b990606ddb": {
       "metadata": {
-        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/d1053da68e8d9cd6d87f1294d679bcec57a110a7"
+        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/05f1ddbee83bdc6d8f2dfe94013d5b7aa9747dbf?recursive=1"
       },
-      "sha256": "daeb73b7ce130a5a19b9af16e9862813f4289cc117892cf977e46e9b8f4a0f1f",
-      "size": 610
-    },
-    "meta-companion-views-794c2fa07f278808": {
-      "metadata": {
-        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/ca40eb359dc4fa5552470fa985849e3d958fe68c?recursive=1"
-      },
-      "sha256": "a68a63a90fa1b40212c49ce7dcbc906e28d2fb24ac8401a5663012db2dd8243c",
+      "sha256": "73ebaff0b24f5ac3cc88f7443d41482e2aa3f183411e2b76d422c52ef3ea67a0",
       "size": 2376006
+    },
+    "meta-companion-views-89ea99298163289b": {
+      "metadata": {
+        "url": "https://api.github.com/repos/MetaCubeX/meta-rules-dat/git/trees/1d7f3783867082909d0d9898f8ae6b565e03dfb6"
+      },
+      "sha256": "e5c1b4cd97a4aad621539e53a439c92a8990f4bf9ae98f5a2e17f26cad4b3d49",
+      "size": 610
     },
     "meta-companion-views-f0bd2bac4e69b07e": {
       "metadata": {

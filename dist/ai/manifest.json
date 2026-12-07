@@ -23,7 +23,7 @@
     "jsonl": {
       "path": "rules.jsonl.gz",
       "represented_rules": 284,
-      "sha256": "6a85e1ad7b0005a629b9181d15af78b69df94f32bc79ffb23236f0267ce7470b",
+      "sha256": "e7a11c8baee533e5f5db837c2610c0e1f4559aebf0f920dbc2fc3349781d9967",
       "size": 5012,
       "skipped_rules": 0
     },

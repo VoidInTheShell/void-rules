@@ -1,12 +1,12 @@
 {
   "candidate_store": {
     "path": "generated/discovery/candidates.json.gz",
-    "sha256": "c43166f35546aa7794bfbd469519b5bf6144d4a2d622a27c328b1e592ff65a1b",
-    "size": 261867,
-    "total": 5230
+    "sha256": "c5d44daaef93447fd1f9b617f66b32866febb9ca4aa657e6962ab24dfb011aa7",
+    "size": 261926,
+    "total": 5232
   },
   "counts": {
-    "candidate": 5223,
+    "candidate": 5225,
     "registered": 7
   },
   "policy_sha256": "b0940936774eb94480446c357c73e91b7216e0a320030fb3257aa0339e3b1d84",
@@ -15,15 +15,15 @@
       "discoverer": "cross-border-card-catalog",
       "endpoint": "https://card.lengziyu.cn/api/cards?limit=1000&offset=0",
       "endpoints": 2,
-      "matched": 634,
-      "response_set_sha256": "4aafe26689b06b105be73fd700e65c89149676ff3d1b6fdeb6ec0aa216f1cd4a"
+      "matched": 636,
+      "response_set_sha256": "4c6d2c9a52bfad6c47a90bfebae9e2b5b930550a9da11746ba1e84965f380cb4"
     },
     {
       "candidates": 4596,
       "discoverer": "meta-companion-views",
       "endpoints": 4,
       "matched_files": 11490,
-      "response_set_sha256": "808eb3b5fbf2e0128f1f65acb1f1478eecd4f102057c17b0f6b429d4d449cdd8"
+      "response_set_sha256": "f548e0115cb9f634fc3fb32cd6e25c6a985ecaeb8bafcdd3e57e02f2ca538cb6"
     }
   ],
   "stale_rejections": [],
