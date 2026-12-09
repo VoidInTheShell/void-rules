@@ -478,27 +478,27 @@
     "loyalsoldier-reject": {
       "metadata": {
         "behavior": "domain",
-        "changed_at": "2026-12-08T10:56:23+00:00",
-        "etag": "\"8bbe9d9c8af85514f5a647723b75d652d29562b63927e31146f92eeb333d227a\"",
+        "changed_at": "2026-12-09T11:21:28+00:00",
+        "etag": "\"766dfad51bc4d00ebefd65ae4ae32b484018d41f5eb79b52d2552ad5056d3275\"",
         "final_url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
         "format": "mihomo-domain-yaml",
         "id": "loyalsoldier-reject",
         "last_modified": "",
         "license": "GPL-3.0",
-        "parsed_rules": 210950,
+        "parsed_rules": 211341,
         "rejected_rules": 0,
-        "sha256": "0aa4dd064f7d9750e463e36d75a4b6d518a8762029f67abe85b47e531a3e2af1",
-        "size": 6118964,
+        "sha256": "201ef1a841bbabc09927349de67d0af58977c4ef50e4c118b5e734414665d934",
+        "size": 6129554,
         "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt"
       },
-      "sha256": "0aa4dd064f7d9750e463e36d75a4b6d518a8762029f67abe85b47e531a3e2af1",
-      "size": 6118964
+      "sha256": "201ef1a841bbabc09927349de67d0af58977c4ef50e4c118b5e734414665d934",
+      "size": 6129554
     },
     "metacubex-ads": {
       "metadata": {
         "behavior": "domain",
-        "changed_at": "2026-12-08T10:56:23+00:00",
-        "etag": "\"e4318f3e3a4198399878d8f816cab248d66231320970a1d63ed61c2b2d4f51aa\"",
+        "changed_at": "2026-12-09T11:21:28+00:00",
+        "etag": "\"aca188430ea7d39309daca6d5174a30796a9be7631922ed3dae6433a3c224425\"",
         "final_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list",
         "format": "mihomo-domain-text",
         "id": "metacubex-ads",
@@ -506,18 +506,18 @@
         "license": "GPL-3.0",
         "parsed_rules": 911,
         "rejected_rules": 0,
-        "sha256": "a437ace12f0bf7557ab659295d9023fa35baff3801c5a3195dff4edb65d1534f",
+        "sha256": "cdf4e144603aa31641494be7449b7bc1d3d1689746262f77742a86de18b69e2f",
         "size": 17567,
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list"
       },
-      "sha256": "a437ace12f0bf7557ab659295d9023fa35baff3801c5a3195dff4edb65d1534f",
+      "sha256": "cdf4e144603aa31641494be7449b7bc1d3d1689746262f77742a86de18b69e2f",
       "size": 17567
     },
     "metacubex-ai-not-cn": {
       "metadata": {
         "behavior": "domain",
-        "changed_at": "2026-12-08T10:56:23+00:00",
-        "etag": "\"9dfed966e03d51826e75d903cd17cc3202decf6c9f08d7c80969a752151aa1aa\"",
+        "changed_at": "2026-12-09T11:21:28+00:00",
+        "etag": "\"4a0aa8be22635978b151f476f8ebdd43a3c87d74464a0a32892da929caa9950c\"",
         "final_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
         "format": "mihomo-domain-text",
         "id": "metacubex-ai-not-cn",
@@ -525,11 +525,11 @@
         "license": "GPL-3.0",
         "parsed_rules": 227,
         "rejected_rules": 0,
-        "sha256": "fb55c9af1187ccd9e42af9e0a995876d7730b2bee41c8b5249db1a25c30e0d21",
+        "sha256": "540f308288017f08b3c59b2e18a04b8030d24b9086934163a0f4357c64df21b0",
         "size": 4404,
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list"
       },
-      "sha256": "fb55c9af1187ccd9e42af9e0a995876d7730b2bee41c8b5249db1a25c30e0d21",
+      "sha256": "540f308288017f08b3c59b2e18a04b8030d24b9086934163a0f4357c64df21b0",
       "size": 4404
     },
     "metacubex-anthropic": {
@@ -573,8 +573,8 @@
     "metacubex-cryptocurrency": {
       "metadata": {
         "behavior": "domain",
-        "changed_at": "2026-12-08T10:56:23+00:00",
-        "etag": "\"ee09724e18342dae3c1c80ed1b6b8ec3ef7c519397632cab1648bb96fbf6d2ad\"",
+        "changed_at": "2026-12-09T11:21:28+00:00",
+        "etag": "\"63532b20a592a5115e4c17f8e574b3234c579c0df09ca0c1fe0820676bca800a\"",
         "final_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.list",
         "format": "mihomo-domain-text",
         "id": "metacubex-cryptocurrency",
@@ -582,18 +582,18 @@
         "license": "GPL-3.0",
         "parsed_rules": 247,
         "rejected_rules": 0,
-        "sha256": "f1140ce210d2eb36552218aaa57e8dbee16429f16827bde027a64a62fe10ad0d",
+        "sha256": "82220cc36caa844c738520d5f590ebc84d37a9d65bbaf3eae60dd9154982685b",
         "size": 3853,
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.list"
       },
-      "sha256": "f1140ce210d2eb36552218aaa57e8dbee16429f16827bde027a64a62fe10ad0d",
+      "sha256": "82220cc36caa844c738520d5f590ebc84d37a9d65bbaf3eae60dd9154982685b",
       "size": 3853
     },
     "metacubex-finance": {
       "metadata": {
         "behavior": "domain",
-        "changed_at": "2026-12-08T10:56:23+00:00",
-        "etag": "\"543cff44d9e7201286200d34bc14f806b3db5fdaf2e0dbf9ef20b043497b9d62\"",
+        "changed_at": "2026-12-09T11:21:28+00:00",
+        "etag": "\"d126c391ece9694e7765e790068d70ccc346d802743a5eca89cf14ebeb64405f\"",
         "final_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-finance.list",
         "format": "mihomo-domain-text",
         "id": "metacubex-finance",
@@ -601,18 +601,18 @@
         "license": "GPL-3.0",
         "parsed_rules": 664,
         "rejected_rules": 0,
-        "sha256": "783b52c33e6594dab8155cd238fdff613aab1a50c4bb76996f9f8963ba44151f",
+        "sha256": "8336ad200aea591e99152783694a902db10ceaa8e583d21d31e5befbe3a8c638",
         "size": 10347,
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-finance.list"
       },
-      "sha256": "783b52c33e6594dab8155cd238fdff613aab1a50c4bb76996f9f8963ba44151f",
+      "sha256": "8336ad200aea591e99152783694a902db10ceaa8e583d21d31e5befbe3a8c638",
       "size": 10347
     },
     "metacubex-games-cn": {
       "metadata": {
         "behavior": "domain",
-        "changed_at": "2026-12-08T10:56:23+00:00",
-        "etag": "\"0a360e6d66e678e41141585ce6459df5b22adef7d732026c154008719cf9c899\"",
+        "changed_at": "2026-12-09T11:21:28+00:00",
+        "etag": "\"f29b68e5c5d45a98ba9f55498d5742bf3191a908a5129970ec4bff924d8e9327\"",
         "final_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list",
         "format": "mihomo-domain-text",
         "id": "metacubex-games-cn",
@@ -620,11 +620,11 @@
         "license": "GPL-3.0",
         "parsed_rules": 37,
         "rejected_rules": 0,
-        "sha256": "b78965efe6a2ebc8b23ea47fa04987060ea716961e993284482ad90507d1720a",
+        "sha256": "e85f8fcc6712528d376a3bfec298e8f6a65a05cf467ac1502e3096c6be17ed3b",
         "size": 749,
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list"
       },
-      "sha256": "b78965efe6a2ebc8b23ea47fa04987060ea716961e993284482ad90507d1720a",
+      "sha256": "e85f8fcc6712528d376a3bfec298e8f6a65a05cf467ac1502e3096c6be17ed3b",
       "size": 749
     },
     "metacubex-geolocation-not-cn": {
